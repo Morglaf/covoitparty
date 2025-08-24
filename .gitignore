@@ -1,0 +1,39 @@
+# SpecStory explanation file
+.specstory/.what-is-this.md
+
+# Fichiers de configuration sensibles
+config/database.php
+config/api_keys.php
+.env
+
+# Fichiers de données temporaires
+data/*.tmp
+data/*.lock
+
+# Fichiers de cache
+cache/
+*.cache
+
+# Fichiers de logs
+logs/
+*.log
+
+# Fichiers temporaires du système
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Fichiers d'IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Fichiers de dépendances
+vendor/
+node_modules/
+
+# Fichiers de sauvegarde
+*.bak
+*.backup

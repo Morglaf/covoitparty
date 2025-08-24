@@ -1,0 +1,52 @@
+{
+    "users": [
+        {
+            "id": "usr_60d5f1a42b7a1",
+            "name": "Thomas Dupont",
+            "email": "thomas.dupont@example.com",
+            "password": "$2y$10$B4hQ2Y8X9KzZJ5VJlGgK3O2yVJz5pYT9vFUfV9a5Xm5jVfV5P7qYW",
+            "created_at": "2023-01-10 14:30:00",
+            "updated_at": "2023-01-10 14:30:00"
+        },
+        {
+            "id": "usr_60d5f1a42b7a2",
+            "name": "Sophie Martin",
+            "email": "sophie.martin@example.com",
+            "password": "$2y$10$B4hQ2Y8X9KzZJ5VJlGgK3O2yVJz5pYT9vFUfV9a5Xm5jVfV5P7qYW",
+            "created_at": "2023-01-12 09:15:00",
+            "updated_at": "2023-01-12 09:15:00"
+        },
+        {
+            "id": "usr_60d5f1a42b7a3",
+            "name": "Lucas Bernard",
+            "email": "lucas.bernard@example.com",
+            "password": "$2y$10$B4hQ2Y8X9KzZJ5VJlGgK3O2yVJz5pYT9vFUfV9a5Xm5jVfV5P7qYW",
+            "created_at": "2023-01-15 16:45:00",
+            "updated_at": "2023-01-15 16:45:00"
+        },
+        {
+            "id": "usr_60d5f1a42b7a4",
+            "name": "\u00c9milie Dubois",
+            "email": "emilie.dubois@example.com",
+            "password": "$2y$10$B4hQ2Y8X9KzZJ5VJlGgK3O2yVJz5pYT9vFUfV9a5Xm5jVfV5P7qYW",
+            "created_at": "2023-01-20 11:30:00",
+            "updated_at": "2023-01-20 11:30:00"
+        },
+        {
+            "id": "usr_60d5f1a42b7a5",
+            "name": "Antoine Leroy",
+            "email": "antoine.leroy@example.com",
+            "password": "$2y$10$B4hQ2Y8X9KzZJ5VJlGgK3O2yVJz5pYT9vFUfV9a5Xm5jVfV5P7qYW",
+            "created_at": "2023-01-22 13:20:00",
+            "updated_at": "2023-01-22 13:20:00"
+        },
+        {
+            "id": "6825a8dc1fcc60997974b",
+            "name": "gabu",
+            "email": "gabu@morglaf.com",
+            "password": "$2y$10$8HHFRoDUofL\/LTMp5EHQaOcjv\/xzYq.sKUkz349vMrp20HYKOIhTG",
+            "created_at": "2025-05-15 08:42:04",
+            "updated_at": "2025-05-15 08:42:04"
+        }
+    ]
+}

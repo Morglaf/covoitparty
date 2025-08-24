@@ -1,0 +1,23 @@
+{
+    "ride_requests": [
+        {
+            "id": "req_6825b9e783d7826f15d8e",
+            "event_id": "evt_6825a9251ff024a09fd45",
+            "user_id": "6825a8dc1fcc60997974b",
+            "departure_location": "Paris, \u00cele-de-France, France m\u00e9tropolitaine, France",
+            "departure_lat": 48.8588897,
+            "departure_lon": 2.320041,
+            "departure_time": "2025-06-05 20:00:00",
+            "arrival_location": "Route de la Ramaye, Sainte-C\u00e9cile d&#039;Av\u00e8s, Gaillac, Albi, Tarn, Occitanie, France m\u00e9tropolitaine, 81600, France",
+            "arrival_lat": 43.912335,
+            "arrival_lon": 1.8461453,
+            "passenger_count": 1,
+            "is_return_trip": false,
+            "return_departure_time": null,
+            "notes": "",
+            "status": "active",
+            "created_at": "2025-05-15 09:54:47",
+            "updated_at": "2025-05-15 09:54:47"
+        }
+    ]
+}
